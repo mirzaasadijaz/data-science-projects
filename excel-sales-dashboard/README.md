@@ -1,37 +1,44 @@
-This repository features a dynamic Interactive Sales & Business Dashboard built using Microsoft Excel. This project demonstrates the power of Excel for data storytelling, utilizing advanced features like PivotTables, Slicers, and VBA macros to create a professional-grade business intelligence tool.
+# Excel Sales Dashboard
 
-# 🚀 Project Overview
-The dashboard is designed to transform raw transactional data into high-level executive insights. It provides a "birds-eye view" of business performance, allowing users to filter data across different dimensions in real-time to identify trends, top-performing regions, and product categories.
+An interactive Excel dashboard that shows how close 141 sales executives came to a five-day sales target.
 
-# 📊 Key Features & Functionalities
-Interactive Slicers: Allows users to dynamically filter the entire dashboard by time periods (Year/Month), Geography, or Product Category with a single click.
+*Learning project: Excel dashboard with PivotTables, a slicer and a VBA macro.*
 
-Advanced PivotTables: Behind the scenes, multiple PivotTables aggregate thousands of rows of data into summarized metrics.
+## What it practises
 
-Dynamic Visualizations:
+- Building PivotTables and charts from one table
+- Filtering several PivotTables with one slicer
+- Connecting checkboxes to a VBA macro
 
-Sales Trends: Line charts or Area charts showing growth over time.
+## Contents of `Dashboard1.xlsm`
 
-Regional Performance: Comparisons across different territories.
+| Sheet | Contents |
+|---|---|
+| `DashBoard` | Four PivotTables, four charts, a **Region** slicer and four checkboxes |
+| `Raw Data` | 141 rows and 12 columns: employee code, name, region, sales for five days, total, target and target percentages |
 
-Category Breakdown: Pie or Doughnut charts illustrating the revenue share of different product lines.
+The PivotTables show total sales (twice), the target hit percentage and the percentage still missing, each by sales executive.
 
-KPI Tracking: Clear visualization of Key Performance Indicators such as Total Revenue, Total Profit, and Total Units Sold.
+The macro `SlicerConnection` connects each PivotTable to the Region slicer when its checkbox is ticked, and disconnects it when the box is cleared. One click can therefore filter one table or all four.
 
-VBA & Macros: The .xlsm format indicates integrated automation, likely used for refreshing data connections, resetting filters, or generating automated reports.
+## Results
 
-# 🛠️ Technical Components
-Data Modeling: Establishment of relationships between data tables.
+Calculated from the `Raw Data` sheet:
 
-Slicers & Timelines: For a user-friendly, "app-like" navigation experience.
+- The 141 executives have total sales of 38,945, an average of 276 each.
+- Every target is 500, and nobody reached it. The best result is 389, which is 77.8% of the target.
+- The data covers eight regions with 17 or 18 executives each.
 
-Conditional Formatting: Highlighting outliers, targets met, or areas requiring attention.
+## How to use it
 
-Excel Macros (VBA): Custom scripts to enhance dashboard interactivity and performance.
+1. Download `Dashboard1.xlsm` and open it in Microsoft Excel 2010 or newer.
+2. Choose **Enable Content** if you want to use the checkboxes. You can read the macro first with **Alt + F11**. It only changes slicer connections in this workbook.
+3. Tick the tables that the slicer should control, then choose a region.
 
-# 📈 Potential Business Insights
-Identifying seasonal spikes in sales.
+Slicers and macros may not work in other programs, such as LibreOffice or Google Sheets.
 
-Pinpointing underperforming regions that require marketing intervention.
+## Limitations
 
-Understanding which customer segments contribute most to the bottom line.
+- The data covers five days without calendar dates, so it cannot show monthly or seasonal trends.
+- The source of the data was not recorded. The names look like example data, but this has not been confirmed.
+- The currency or unit of the sales figures is not stated.

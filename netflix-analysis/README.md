@@ -1,47 +1,34 @@
-This repository contains an extensive Exploratory Data Analysis (EDA) of a movie database featuring over 9,000 entries. The project focuses on uncovering trends in genres, popularity, and voting patterns across decades of cinema.
+# Movie Genres, Votes and Popularity
 
-# 🚀 Project Overview
-This analysis seeks to answer key questions about the film industry, such as which genres dominate the market, the relationship between release years and movie volume, and identifying the outliers in terms of popularity and fan engagement.
+Explores genres, vote averages, popularity and release years in a movie database.
 
-# 📊 Key Features & Analysis
-Data Wrangling:
+*Learning project: exploratory data analysis.*
 
-Loading the mymoviedb.csv dataset with specific handling for line terminators.
+## What it practises
 
-Cleaning and formatting the Release_Date to extract years for temporal analysis.
+- Splitting a column that holds several values
+- Grouping numbers into quartiles
+- Keeping movie counts and genre counts apart
 
-Handling large datasets and ensuring data integrity for over 9,000 rows.
+## Data
 
-Genre Exploration:
+`mymoviedb.csv` has 9,827 movies and 9 columns. It matches the [9000+ Movies Dataset](https://www.kaggle.com/datasets/disham993/9000-movies-dataset) on Kaggle, which was collected from TMDB (The Movie Database).
 
-Identifying "Drama" as the most frequent genre, accounting for over 14% of the total dataset.
+## Results
 
-Analyzing genre combinations and their frequency.
+- Drama is the most common genre, listed for 38% of the movies.
+- Drama also has the largest share of the top group by vote average (about 20% of the genre labels in that group).
+- *Spider-Man: No Way Home* has the highest popularity score.
+- 2021 is the release year with the most movies (714).
 
-Popularity & Voting Insights:
+![Line chart of movies by release year. The count rises over time and peaks in 2021.](../assets/movies-by-release-year.png)
 
-Analyzing "Spider-Man: No Way Home" as a top performer in popularity.
+## Limitations
 
-Identifying movies with the highest and lowest engagement rates.
+- **The data does not say which movies are on Netflix**, despite the folder name.
+- The file is a selection, so yearly counts do not measure how many movies were made.
+- Vote averages are not weighted by the number of votes.
 
-Investigating the 25.5% of the dataset that holds the "popular vote."
+## How to run
 
-Temporal Trends:
-
-Visualizing the volume of movies released per year, identifying 2020 as a peak year for filming in this specific dataset.
-
-# 🛠️ Tools & Libraries
-Python 3
-
-Pandas & NumPy: For complex data cleaning and aggregation.
-
-Matplotlib & Seaborn: For creating statistical visualizations such as count plots and distribution charts.
-
-# 📉 Summary of Findings
-Most Frequent Genre: Drama.
-
-Highest Voted Genre: Drama (over 18.5% of the high-popularity movies).
-
-Most Popular Movie: Spider-Man: No Way Home (Action, Adventure, Sci-Fi).
-
-Peak Production Year: 2020.
+Install the packages as described in the [main README](../README.md#installation), then open `movies.ipynb` in Jupyter and run all cells.

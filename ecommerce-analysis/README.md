@@ -1,31 +1,33 @@
-# 🚀 Project Overview
-The primary objective of this project is to explore retail sales data to identify trends, seasonal patterns, and profitability across different customer segments and geographic regions.
+# Superstore Sales and Profit
 
-# 📊 Key Features & Analysis
-Data Preprocessing: - Loading large-scale E-commerce data with proper encoding for special characters.
+Looks at sales and profit by month, product category and customer segment, with interactive Plotly charts.
 
-Standardizing date formats for Order Date and Ship Date to enable time-series analysis.
+*Learning project: exploratory data analysis.*
 
-Feature engineering: Extracting Order Year, Order Month, and Day of Week from timestamps.
+## What it practises
 
-Sales Performance Analysis: - Monthly Trends: Aggregated sales data by month to identify peak performance periods (e.g., significant sales spikes in November and December).
+- Creating year, month and weekday columns from dates
+- Grouping and comparing totals
+- Building interactive charts with Plotly
 
-Interactive Visualizations: Utilizing Plotly and Seaborn to create dynamic charts that allow for deep dives into specific data points.
+## Data
 
-Segmentation Strategy: - Analyzing performance across different customer segments (Consumer, Corporate, Home Office).
+`Sample - Superstore.csv` has 9,994 order lines from 2014 to 2017. It is a widely used sample dataset, also published as [Superstore Dataset](https://www.kaggle.com/datasets/vivek468/superstore-dataset-final) on Kaggle. One repeated order line is removed.
 
-Evaluating the Sales_to_Profit_Ratio to determine the most lucrative business areas.
+## Results
 
-# 🛠️ Tools & Libraries
-Python 3
+- The fourth quarter brings in about 38% of sales.
+- Furniture has a profit margin of 2.5%, compared with about 17% for the other two categories.
+- Tables, bookcases and supplies lose money overall.
+- Order lines with a discount above 20% lost about $135,000 in total.
 
-Pandas: For robust data manipulation and cleaning.
+![Bar chart of profit by sub-category. Copiers earn the most and tables lose the most.](../assets/superstore-profit-by-sub-category.png)
 
-Plotly: To generate high-quality interactive visualizations.
+## Limitations
 
-Seaborn & Matplotlib: For statistical data visualization.
+- This is sample data and not a real business.
+- The link between discounts and losses is an association, not proof of a cause.
 
-# 📈 Insights Preview
-The analysis reveals a clear seasonality in sales, with the final quarter showing the highest revenue.
+## How to run
 
-Profitability varies significantly by segment, providing a basis for targeted marketing and inventory management strategies.
+Install the packages as described in the [main README](../README.md#installation), then open `ecommerce.ipynb` in Jupyter and run all cells.

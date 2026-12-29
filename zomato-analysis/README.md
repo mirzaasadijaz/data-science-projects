@@ -1,37 +1,34 @@
-This repository contains a detailed Zomato Restaurant Data Analysis project. Using Python, this project explores restaurant listing data to understand dining trends, pricing distributions, and customer preferences across various locations and establishment types.
+# Zomato Restaurants
 
-# 🚀 Project Overview
-The goal of this analysis is to identify what factors contribute to a restaurant's success on Zomato. The project examines the relationship between ratings, costs, online ordering availability, and restaurant types to provide a data-driven look at the food industry.
+Looks at restaurant types, ratings, votes, costs and online ordering in a small Zomato extract.
 
-# 📊 Key Features & Analysis
-Data Loading & Inspection: Initial exploration of the dataset to understand the structure, column types, and basic statistics of restaurant listings.
+*Learning project: exploratory data analysis.*
 
-Dining Type Analysis: - Investigating the distribution of restaurant types (e.g., Casual Dining, Cafes, Quick Bites).
+## What it practises
 
-Identifying which types of outlets are most prevalent in the dataset.
+- Converting ratings such as `4.1/5` to numbers
+- Comparing totals with typical values
+- Box plots and heatmaps
 
-Customer Preference Insights: - Analyzing the impact of Online Ordering vs. Offline Dining on restaurant popularity.
+## Data
 
-Comparing ratings between restaurants that offer table booking and those that do not.
+`Zomato data .csv` has 148 rows and 7 columns. The original source was not recorded. The costs are assumed to be in Indian rupees.
 
-Price & Rating Correlation: - Visualizing the distribution of the "Approx Cost for Two" to identify the most common price points.
+## Results
 
-Using scatter plots and box plots to see if higher-priced restaurants consistently receive better ratings.
+- Dining is the most common type (110 of 148).
+- Dining restaurants have the most votes in total, but the lowest median per restaurant.
+- Restaurants that accept online orders have a median rating of 3.9, compared with 3.4 for the others.
+- The most common cost for two people is 300.
 
-Geographical Analysis: Highlighting top-performing locations based on the number of restaurants and average customer ratings.
+![Box plot of rating by online ordering. Restaurants that accept online orders have higher ratings.](../assets/zomato-rating-by-online-ordering.png)
 
-# 🛠️ Tools & Libraries
-Python 3
+## Limitations
 
-Pandas: For data manipulation and aggregation.
+- With 148 rows, small groups are not reliable. Only 7 rows are buffets and 8 offer table booking.
+- The rating difference is an association. It does not show that online ordering improves ratings.
+- The file has no location or cuisine column.
 
-NumPy: For numerical operations.
+## How to run
 
-Matplotlib & Seaborn: For creating statistical charts and heatmaps.
-
-# 📈 Insights Preview
-Analysis of whether a "Vote" count significantly influences the overall "Rate" of a restaurant.
-
-Breakdown of the most popular cuisines and how they are distributed across different price brackets.
-
-Visual evidence of whether "Online Delivery" availability leads to a higher volume of customer reviews.
+Install the packages as described in the [main README](../README.md#installation), then open `zomato.ipynb` in Jupyter and run all cells.

@@ -1,31 +1,33 @@
-# 🚀 Project Overview
-The goal of this analysis is to derive insights from E-commerce data regarding iPhone sales. By cleaning and visualizing the data, the project identifies which models are the most popular, how pricing affects ratings, and which models offer the best value through discounts.
+# iPhone Listings on Flipkart
 
-# 📊 Key Features & Analysis
-Data Cleaning: - Verification of missing values (none found in the dataset).
+Compares prices, discounts and customer ratings of iPhones listed on the Indian online shop Flipkart.
 
-Descriptive statistical summaries of Sale Price, Mrp, Discount Percentage, and Star Rating.
+*Learning project: exploratory data analysis.*
 
-Top Performer Identification: - Sorting and identifying the Top 10 Highest Rated iPhones (led by models like the iPhone 11 Pro Max with a 4.7 rating).
+## What it practises
 
-Determining the most expensive and most affordable iPhone models in the current catalog.
+- Sorting and grouping a small dataset
+- Noticing when rows are not independent
+- Scatter plots with trend lines
 
-Customer Sentiment Analysis: - Exploration of the relationship between the number of ratings and the actual star rating.
+## Data
 
-Identification of models with the highest customer engagement based on review counts.
+`apple_products.csv` has 62 listings and 11 columns. It matches [Apple iPhone Data](https://www.kaggle.com/datasets/komalkhetlani/apple-iphone-data) on Kaggle. Prices are in Indian rupees.
 
-Interactive Visualizations: - Utilizing Plotly and Pandas to create dynamic charts that visualize product distribution and pricing trends.
+## Results
 
-# 🛠️ Tools & Libraries
-Python 3
+- The iPhone SE has the most ratings (95,909), followed by the iPhone XR and iPhone 11.
+- Star ratings are all between 4.5 and 4.7. The iPhone 11 Pro Max has 4.7.
+- Sale prices run from ₹29,999 to ₹140,900.
+- Cheaper phones and phones with larger discounts have more ratings.
 
-Pandas & NumPy: For data manipulation and numerical analysis.
+![Bar chart of ratings by model. The iPhone SE is first, then the iPhone XR and iPhone 11.](../assets/iphone-ratings-by-model.png)
 
-Plotly Express & Graph Objects: For high-quality, interactive data visualizations.
+## Limitations
 
-# 📈 Insights Preview
-The iPhone 11 Pro Max consistently holds the highest star rating (4.7) across multiple storage variants.
+- **The file has no sales figures**, despite the folder name. The number of ratings is only a rough sign of popularity.
+- Variants of a phone share the same rating count, so the 62 rows contain only 19 different pairs of rating and review counts.
 
-There is a broad range in pricing, with sale prices ranging from approximately 29,999 to 140,900.
+## How to run
 
-High-rated models often maintain their rating despite having thousands of customer reviews, indicating strong product satisfaction.
+Install the packages as described in the [main README](../README.md#installation), then open `iPhone Sales Analysis.ipynb` in Jupyter and run all cells.

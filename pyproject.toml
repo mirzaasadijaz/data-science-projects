@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ds-projects"
+version = "0.1.0"
+description = "Exploratory data analysis notebooks for learning and practice"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=2.2",
+    "numpy>=2.0",
+    "matplotlib>=3.9",
+    "seaborn>=0.13.2",
+    "plotly>=6.0",
+    "statsmodels>=0.14.4",
+    "jupyterlab>=4.2",
+]
+
+[project.optional-dependencies]
+trends = ["pytrends==4.9.2"]
+dev = ["pytest>=8", "ruff>=0.9", "openpyxl>=3.1", "nbclient>=0.10", "kaleido>=1.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "W"]
