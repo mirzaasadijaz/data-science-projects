@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# Environments and secrets
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Extracted copy of the zipped Airbnb data (the notebook reads the zip directly)
+airbnb-analysis/air_bnb_data.csv
+
+# Office lock files
+~$*
+
+# Operating system and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

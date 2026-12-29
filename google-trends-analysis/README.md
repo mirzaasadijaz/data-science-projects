@@ -1,36 +1,34 @@
-# Google Searching Keywords Analysis project
-This repository contains a specialized Google Search Analysis project that leverages the pytrends library to analyze real-time search engine data. The project focuses on visualizing search interest trends over time, specifically targeting the "Data Science" field and comparing it across different keywords.
+# Google Search Interest in Data Science
 
-# 🚀 Project Overview
-The objective of this analysis is to harness Google Trends data to understand public interest and market demand. By using the Google API, the project retrieves live data to identify seasonal peaks, geographical interest, and the comparative popularity of specific tech-related search terms.
+Requests data from Google Trends to compare interest in "data science" between countries, over time and with related terms.
 
-# 📊 Key Features & Analysis
-Live Data Integration: Uses the pytrends API to connect directly to Google Trends, specifically configured for the Pakistan timezone (tz=-300).
+*Learning project: exploratory data analysis.*
 
-Keyword Trend Analysis: - Analyzing the historical interest of the keyword "Data Science" over a specific time horizon.
+## What it practises
 
-Identifying "Interest Over Time" to see if the field is growing, stagnating, or declining.
+- Requesting live data with a Python library
+- Reading relative values correctly
+- Reshaping a table for a line chart
 
-Comparative Analysis: - Comparing multiple related keywords (e.g., "Data Science" vs. "Machine Learning") to see which topics dominate the search landscape.
+## Data
 
-Utilizing melted dataframes for compatibility with advanced Seaborn line plots.
+Google Trends, through [pytrends](https://github.com/GeneralMills/pytrends). This unofficial library is no longer maintained, and requests may fail with error 429 (too many requests). No API key is needed.
 
-Data Visualization: - Time-Series Plots: Clean, line-based visualizations using Seaborn and Matplotlib with a whitegrid style for high readability.
+## Results
 
-Interactive Charts: Using Plotly Express for dynamic exploration of search peaks.
+The saved results were requested on 29 December 2026 and cover the twelve months before that date:
 
-# 🛠️ Tools & Libraries
-Python 3
+- Singapore (100) and South Korea (85) show the highest relative interest. Pakistan scores 46.
+- "Machine learning" has the highest interest of the five compared terms in every week.
+- Interest in all five terms fell sharply between mid-September and October 2026. The cause was not investigated.
 
-Pytrends: The pseudo-API for Google Trends.
+![Line chart of weekly interest in data science, with a peak in September 2026 and a sharp fall after it.](../assets/google-trends-data-science.png)
 
-Pandas: For data restructuring and time-series manipulation.
+## Limitations
 
-Matplotlib & Seaborn: For static, publication-quality trend graphs.
+- A new run returns the last twelve months at that time, so the numbers will differ.
+- Values are relative to the highest point in each request. They are not search counts.
 
-Plotly: For interactive web-ready visualizations.
+## How to run
 
-# 📈 Insights Preview
-The analysis identifies specific months where interest in "Data Science" spikes, potentially correlating with university admission cycles or major industry conferences.
-
-Comparative plotting reveals how "Data Science" stacks up against other trending tech keywords in terms of total search volume.
+Install the packages as described in the [main README](../README.md#installation), including `pip install -e ".[trends]"`. Then open `Google Search Analysis.ipynb` in Jupyter and run all cells.

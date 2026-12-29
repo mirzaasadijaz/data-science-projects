@@ -1,42 +1,32 @@
-# New York City Airbnb Data Analysis & Visualization
-This repository contains a comprehensive Exploratory Data Analysis (EDA) of a New York City Airbnb dataset. The project involves extensive data cleaning, preprocessing, and the generation of visual insights to understand the dynamics of the short-term rental market in NYC.
+# New York City Airbnb Listings
 
-# 🚀 Project Overview
-The primary goal of this analysis is to explore the pricing trends, room type distributions, and geographical popularity of Airbnb listings. By leveraging Python's data science stack, this notebook transforms raw, messy data into actionable insights.
+Cleans a messy table of Airbnb listings and looks at price, room type, borough and review dates.
 
-# 📊 Key Features & Analysis
-Data Cleaning & Preprocessing: - Handling significant missing values in columns like host_identity_verified, house_rules, and license.
+*Learning project: exploratory data analysis.*
 
-Type conversion for date columns (last review) and monetary values (price, service fee).
+## What it practises
 
-Standardizing categorical data and removing duplicate entries.
+- Finding repeated rows, misspellings and impossible values
+- Converting text prices and dates
+- Checking whether a dataset looks realistic
 
-Statistical Summary: Descriptive statistics to understand the spread and central tendencies of pricing and availability.
+## Data
 
-# Data Visualizations:
+`air_bnb_data.zip` contains one CSV with 102,599 rows and 26 columns. It matches [Airbnb Open Data](https://www.kaggle.com/datasets/arianazmoudeh/airbnbopendata) on Kaggle. After cleaning, 102,058 rows remain.
 
-Price Distribution: A histogram with Kernel Density Estimation (KDE) showing the frequency of different listing prices.
+## Results
 
-Room Type Analysis: Categorical count plots displaying the dominance of "Private rooms" and "Entire home/apt."
+- Manhattan and Brooklyn hold more than 80% of the listings.
+- Entire homes and private rooms make up almost all listings.
+- The median price is between $623 and $652 for every room type.
 
-Neighborhood Insights: Visualization of listing counts across different NYC neighborhood groups (Brooklyn, Manhattan, Queens, etc.).
+![Box plot of price by room type. All four room types have nearly the same distribution.](../assets/airbnb-price-by-room-type.png)
 
-Price vs. Room Type: Box plots illustrating how listing prices vary by the type of accommodation.
+## Limitations
 
-Temporal Trends: A time-series analysis showing the growth/frequency of reviews over time.
+- Prices are spread evenly from $50 to $1,200, and the service fee is always about 20% of the price. Both suggest synthetic values, so the price results say nothing reliable about the real market.
+- Each listing has only the date of its last review. The data cannot show how reviews grew over time.
 
-# 🛠️ Tools & Libraries
-Python 3
+## How to run
 
-Pandas: Data manipulation and cleaning.
-
-NumPy: Numerical operations.
-
-Matplotlib & Seaborn: Statistical data visualization.
-
-# 📈 Insights Preview
-The dataset contains over 100,000 listings across all major NYC boroughs.
-
-Pricing follows a relatively even distribution across a wide range, indicating a diverse market from budget to luxury stays.
-
-Manhattan and Brooklyn remain the most densely populated areas for Airbnb listings.
+Install the packages as described in the [main README](../README.md#installation), then open `air bnb.ipynb` in Jupyter and run all cells.
